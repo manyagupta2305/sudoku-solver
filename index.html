@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sudoku Solver</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Sudoku Solver</h1>
+
+    <!-- The 9x9 grid cells are created by script.js -->
+    <div id="board" class="board"></div>
+
+    <div class="buttons">
+      <button id="solve-btn" type="button">Solve</button>
+      <button id="clear-btn" type="button">Clear</button>
+      <button id="sample-btn" type="button">Load Sample Puzzle</button>
+      <button id="upload-btn" type="button">Upload Puzzle Image</button>
+    </div>
+
+    <!-- Hidden file picker, opened by the "Upload Puzzle Image" button -->
+    <input type="file" id="image-input" accept="image/*" hidden />
+
+    <!-- Shows why a puzzle cannot be solved (or a success message) -->
+    <p id="message" class="message"></p>
+
+    <!-- Small preview of the uploaded puzzle image -->
+    <img id="preview" class="preview" alt="Uploaded Sudoku puzzle" hidden />
+
+    <!-- Tesseract.js (OCR engine) - used only to recognize the digits
+       inside each cell of an uploaded puzzle image -->
+    <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+
+    <script src="script.js"></script>
+  </body>
+</html>
